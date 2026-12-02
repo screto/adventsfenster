@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Audio Player</title>
+  <title>Adventsfenster</title>
   <style>
     * {
       box-sizing: border-box;
@@ -25,18 +25,25 @@
       padding: 32px 24px;
       border-radius: 16px;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-      max-width: 420px;
+      max-width: 480px;
       width: 100%;
       text-align: center;
     }
     h1 {
-      font-size: 1.3rem;
+      font-size: 1.4rem;
       margin-bottom: 8px;
     }
     p {
       color: #666;
       font-size: 0.95rem;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
+    }
+    .fenster-bild {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      margin-bottom: 20px;
     }
     audio {
       width: 100%;
@@ -47,15 +54,20 @@
 <body>
 
   <main class="card">
-    <!-- Titel & Beschreibung nach Bedarf anpassen -->
-    <h1>Audiodatei anhören</h1>
-    <p>Tippe auf Play, um die Wiedergabe zu starten.</p>
+    <h1>Adventsfenster</h1>
+    <p>Eine Weihnachtsgeschichte</p>
 
-    <!-- Ersetze 'aufnahme.mp3' durch den genauen Dateinamen deiner MP3 -->
+    <!-- Aktuell sichtbares Bild -->
+    <img src="adventsfenster.jpg" alt="Adventsfenster" class="fenster-bild">
+
+    <!-- VORÜBERGEHEND AUSKOMMENTIERT: Audio-Player -->
+    <!--
     <audio controls preload="metadata">
       <source src="aufnahme.mp3" type="audio/mpeg">
       Dein Browser unterstützt dieses Audioelement leider nicht.
     </audio>
+    -->
+
   </main>
 
 </body>
